@@ -104,6 +104,7 @@ The Kali Linux VM files need to be extracted and prepared before importing them 
 **Status:** ✅ Completed
 
 <img width="1838" height="878" alt="Screenshot 2026-08-10 183524" src="https://github.com/user-attachments/assets/9ae264c3-6ac4-4186-9119-c63b742e4899" />
+<img width="570" height="265" alt="7zip-extract-archive" src="https://github.com/user-attachments/assets/4b6c32b4-e0f5-49a6-832d-8f4e63847b56" />
 
 
 
