@@ -1,4 +1,7 @@
-   # 🔐 Cybersecurity Lab Environment Setup
+   <h1 align="center"> 💻 Cybersecurity Lab Environment Setup</h1>
+
+<p align="center">
+</p>
 <p align="center">
 
   <img src="https://img.shields.io/badge/Networkwalks-Cybersecurity%20Internship-0A84FF?style=for-the-badge" alt="Networkwalks">
@@ -20,7 +23,6 @@
   VirtualBox • Kali Linux • Virtual Networking • Linux Networking
 </p>
 
----
 ---
 # 🎯 Lab Purpose
 
@@ -229,8 +231,13 @@ The snapshot provides a **safe restore point** before continuing with future cyb
 
 <img width="1916" height="996" alt="Screenshot 2026-08-10 153013" src="https://github.com/user-attachments/assets/afdd5883-9313-4554-984a-f644aac67dc3" />
 
+---
 
-> **Add Screenshot Here**
+# 🎥 Project Demo
+
+A short demonstration of the completed **Cybersecurity Lab Environment Setup**, showing the configured VirtualBox environment, NAT Network, Kali Linux VM, network configuration, and snapshot setup.
+
+📹 **Demo Video:** [Watch the Project Demo](https://github.com/user-attachments/assets/951e0267-c9e3-40a0-85e6-ecb7daed2ac1)
 
 ---
 
