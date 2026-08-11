@@ -79,7 +79,16 @@ The lab will be used as a foundation for practical learning in:
 
 ---
 
-# 🛠️ Tools & Technologies
+
+# 🔗 Tools & Resources
+
+- **7-Zip:** [https://7-zip.org/download.html](https://7-zip.org/download.html)
+- **VirtualBox:** [https://virtualbox.org/wiki/Downloads](https://virtualbox.org/wiki/Downloads)
+- **Kali Linux:** [https://kali.org/get-kali](https://kali.org/get-kali)
+
+---
+
+# 📝 Steps 1/6 
 
 - 7-Zip
 - Oracle VirtualBox
